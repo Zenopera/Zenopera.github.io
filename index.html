@@ -2,252 +2,247 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Zeno Peracchione – Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeno Peracchione – Data Scientist</title>
+    <meta name="description" content="Portfolio of Zeno Peracchione: MSc in Mathematical Engineering (Statistical Learning), Data Graduate at Fever in Madrid. Bayesian modelling, machine learning and large-scale data analysis.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Hero section: About + Photo -->
-    <header class="hero">
-        <div class="hero-text">
-            <h1>Zeno Peracchione</h1>
-            <p class="subtitle">Data Scientist / Machine Learning Enthusiast</p>
-
-            <p><strong>Hey! I'm Zeno.</strong></p>
-
-            <p>
-                I am an MSc graduate in <strong>Mathematical Engineering</strong> 
-                (Statistical Learning track) at <strong>Politecnico di Milano</strong>,
-                currently working as a <strong>Data Science Intern</strong> at the
-                <strong>Ministry of Education of Luxembourg</strong>
-                (SCRIPT Service, Data Division). 
-                I graduated in <strong>Mathematical Engineering on March 26, 2026</strong>.
-            </p>
-
-            <p>
-                I am currently looking for a role that motivates me and allows me to apply my
-                technical skills while continuously learning and growing. I consider myself
-                sociable and proactive, enjoying challenging and stimulating environments
-                that foster collaboration and knowledge sharing.
-            </p>
-        </div>
-
-        <div class="hero-image">
-            <img src="assets/images/MyFace.jpg" alt="Zeno Peracchione">
-        </div>
+    <!-- Navigation -->
+    <header class="topbar">
+        <a class="brand" href="#top">Zeno Peracchione</a>
+        <nav aria-label="Main">
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#experience">Experience</a>
-        <a href="#university">University</a>
-        <a href="#projects">Projects</a>
-        <a href="#udemy">Udemy Courses</a>
-        <a href="#passions">Passions</a>
-    </nav>
+    <main id="top">
 
-    <!-- Experience Section -->
-    <section id="experience">
-        <h2>Experience</h2>
-
-        <div class="experience-item">
-            <h3>Data Science Intern</h3>
-            <p class="experience-meta">
-                Ministry of Education of Luxembourg — SCRIPT (Data Division) <br>
-                <em>2024 – Present</em>
-            </p>
-
-            <ul>
-                <li>
-                    Work with large-scale ministerial educational datasets to support
-                    analytical requests and contribute to data-driven initiatives such as
-                    hackathons, public presentations and research projects.
-                </li>
-                <li>
-                    Develop my MSc thesis project on modeling student outcomes using a
-                    trivariate semiparametric mixed model estimated via an
-                    Expectation–Maximization framework.
-                </li>
-                <li>
-                    Apply advanced statistical and machine learning methods to analyze the
-                    influence of socioeconomic, linguistic and demographic factors on
-                    students’ performance.
-                </li>
-                <li>
-                    Collaborate with multidisciplinary teams to translate complex analyses
-                    into actionable insights for policy and research.
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- University Section -->
-    <section id="university">
-        <h2>University achievements</h2>
-
-        <!-- Masters Degree -->
-        <div class="university-item">
-            <h3>Master Degree – Mathematical Engineering (Statistical Learning track)</h3>
-            <p><em>Politecnico di Milano | 2023 – 2026</em></p>
-
-            <p>
-                I completed my Master's degree in <strong>Mathematical Engineering</strong>, 
-                choosing the <strong>Statistical Learning track</strong> to deepen my expertise in data-driven modeling.
-            </p>
-
-            <p>
-                Characterizing courses included <strong>Machine Learning, Artificial Neural Networks and Deep Learning, 
-                Applied Statistics, Bayesian Statistics, Real and Functional Analysis</strong>. 
-                The program focuses on advanced methodologies for statistical modeling and 
-                problem solving using data.
-            </p>
-
-            <p>
-                Developed expertise in designing, implementing, and analyzing machine learning models, 
-                and applying rigorous statistical approaches to extract insights from complex datasets.
-            </p>
-        </div>
-
-        <!-- Bachelor Degree -->
-        <div class="university-item">
-            <h3>Bachelor Degree – Mathematical Engineering</h3>
-            <p><em>Politecnico di Milano | 2020 – 2023</em></p>
-
-            <p>
-                During my Bachelor's degree, I studied the <strong>Mathematical Engineering program</strong> 
-                at Politecnico di Milano. The curriculum covered a wide range of mathematical and engineering topics 
-                and introduced practical applications in finance, modeling, and data science.
-            </p>
-
-            <p>
-                Built a strong mathematical and engineering foundation, focusing on numerical methods, 
-                optimization, and statistical modeling.
-            </p>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="project-item">
-            <h3>Master Thesis – Trivariate Non-Parametric Model</h3>
-            <p>
-                Developed a trivariate, data-driven model to analyze the effects of classroom environments 
-                on student performance. Each class was associated with a cluster representing positive 
-                or negative impact on student scores, estimated using an Expectation-Maximization algorithm. 
-                The methodology was inspired by research at Politecnico di Milano and applied in the context 
-                of Luxembourgish educational data.
-            </p>
-            <p>
-                The model has been successfully used at SCRIPT, Ministry of Education of Luxembourg.
-            </p>
-        </div>
-
-        <div class="project-item">
-            <h3>Deep Learning – Blood Cell Classification</h3>
-            <p>
-                Collaborated on a multi-class image classification project to identify 8 types of blood cells 
-                from 96x96 RGB images. Started with a baseline CNN and progressed to transfer learning with 
-                pre-trained models, applying fine-tuning, data augmentation, and regularization to improve performance.
-            </p>
-            <p>
-                The final model (ConvNeXtSmall) reached 97.66% accuracy on local test data.
-            </p>
-            <p>
-                <strong>My contribution:</strong> Selected layers for fine-tuning, refined augmentation strategies, 
-                and optimized the model pipeline.
-            </p>
-            <p>
-                <a href="assets/pdfs/Report_LOS_PINGUINOS.pdf" target="_blank">Read the full project report (PDF)</a>
-            </p>
-        </div>
-
-        <div class="project-item">
-            <h3>Bayesian Marketing Mix Modeling (MMM)</h3>
-            <p>
-                Applied Bayesian Marketing Mix Modeling to analyze the impact of advertising, pricing, and 
-                competitor activities on sales in the fiber-optic telecommunications industry.
-            </p>
-            <p>
-                Developed models using Fourier basis functions and Gaussian Processes 
-                to capture seasonality and time-varying effects.
-            </p>
-            <p>
-                <a href="assets/pdfs/Final_Presentation.pdf" target="_blank">Read the full project report (PDF)</a>
-            </p>
-        </div>
-    </section>
-
-    <!-- Udemy Courses Section -->
-    <section id="udemy">
-        <h2>Udemy Courses</h2>
-
-        <div class="course-item">
-            <h3>Speak Like a Pro: Public Speaking for Professionals</h3>
-            <p>
-                Master presentation skills and impromptu speaking, conquer speech anxiety, 
-                and effectively communicate ideas to any audience.
-            </p>
-            <p><strong>Instructor:</strong> Jennifer Hennings</p>
-            <p><em>Completed</em></p>
-        </div>
-
-        <div class="course-item">
-            <h3>The AI Engineer Course 2026: Complete AI Engineer Bootcamp</h3>
-            <p>
-                Complete AI Engineer training covering Python, NLP, Transformers, LLMs, 
-                LangChain, Hugging Face, and API integration.
-            </p>
-            <p><strong>Instructor:</strong> 365 Careers</p>
-            <p><em>Completed</em></p>
-        </div>
-    </section>
-
-    <!-- Passions Section -->
-    <section id="passions">
-        <h2>Passions</h2>
-
-        <p>
-            I am passionate about sports and staying active, especially in nature. I enjoy playing basketball, 
-            hiking, skiing, and recently I have been really into bouldering. 
-            I am also a music enthusiast and have started a musical project with a friend, 
-            which is still in its early, unpublished stage.
-        </p>
-
-        <div class="passion-media">
-            <div class="media-item">
-                <video controls>
-                    <source src="assets/videos/musicc.mp4" type="video/mp4">
-                </video>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Statistics and machine learning, applied to real decisions.</h1>
+                <p class="lead">
+                    I'm Zeno, a Data Graduate at <strong>Fever</strong> in Madrid. I hold an MSc in
+                    Mathematical Engineering (Statistical Learning) from Politecnico di Milano
+                    and I enjoy turning large datasets into models that people can trust and act on.
+                </p>
+                <p>
+                    My work so far covers probabilistic and mixed-effects modelling, forecasting with
+                    uncertainty, data pipelines and analysis of datasets with over a million records.
+                    I'm proactive, I like collaborating across teams and I learn fast.
+                </p>
+                <p class="actions">
+                    <a class="btn primary" href="assets/pdfs/CV_Zeno_Peracchione.pdf" target="_blank" rel="noopener">Download CV</a>
+                    <a class="btn" href="https://github.com/Zenopera" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn" href="#contact">Get in touch</a>
+                </p>
             </div>
 
-            <div class="media-item">
-                <video controls>
+            <div class="hero-side">
+                <img class="portrait" src="assets/images/MyFace.jpg" alt="Portrait of Zeno Peracchione">
+                <!-- Posterior curve with a credible interval: a nod to the Bayesian work -->
+                <svg class="posterior" viewBox="0 0 320 90" role="img" aria-label="Illustration of a posterior distribution with a shaded credible interval">
+                    <path class="band" d="M92 80 C110 80 120 40 140 24 C150 16 170 16 180 24 C200 40 210 80 228 80 Z"/>
+                    <path class="curve" d="M10 80 C60 80 90 80 110 50 C130 18 150 10 160 10 C170 10 190 18 210 50 C230 80 260 80 310 80"/>
+                    <line class="axis" x1="10" y1="80" x2="310" y2="80"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <div>
+                        <h3>Data Graduate, Graduate Program</h3>
+                        <p class="org">Fever, Madrid</p>
+                    </div>
+                    <p class="when">Sep 2026 – Present</p>
+                </div>
+                <ul>
+                    <li>Rotate across verticals (Data Science, Machine Learning, Data Engineering), delivering data tasks for each; the final three months are dedicated to a single team (Data Science).</li>
+                    <li>Build and maintain data pipelines and DAGs that trigger automated alerts on event ticket price changes, supporting pricing decisions.</li>
+                    <li>Develop a similarity model to match comparable events and estimate ticket demand.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <div>
+                        <h3>Data Science Intern</h3>
+                        <p class="org">Ministry of Education of Luxembourg, SCRIPT Service, Data Division</p>
+                    </div>
+                    <p class="when">Sep 2025 – Mar 2026</p>
+                </div>
+                <ul>
+                    <li>Analyzed large-scale ministerial educational datasets in a centralized data warehouse (1M+ records) to support daily policy-driven analytical and reporting requests, and handled data management, cleaning and structuring for international studies and projects (ICILS, PISA, First Lego League, hackathons).</li>
+                    <li>Developed a trivariate semiparametric mixed-effects model estimated via the Expectation–Maximization algorithm to study class-level effects in Luxembourgish primary education (my MSc thesis).</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article class="entry">
+                <h3>Bayesian Marketing Mix Modeling</h3>
+                <p class="tags">Python, PyMC, Gaussian Processes, hierarchical models</p>
+                <p>
+                    Analyzed the impact of advertising, pricing and competitor activity on sales in the
+                    fiber-optic telecommunications industry. Hierarchical Bayesian models with Fourier bases
+                    and Gaussian Processes capture seasonality and dynamic advertising effects, including
+                    non-linear saturation and carryover.
+                </p>
+                <p>
+                    Competitor and pricing data feed probabilistic sales forecasts with full uncertainty
+                    quantification, to support marketing budget optimization.
+                </p>
+                <p class="links">
+                    <a href="https://github.com/Zenopera/MMM_Bayesian_Project" target="_blank" rel="noopener">Repository</a>
+                    <a href="assets/pdfs/Final_Presentation.pdf" target="_blank" rel="noopener">Final presentation (PDF)</a>
+                </p>
+            </article>
+
+            <article class="entry">
+                <h3>Master Thesis: Trivariate Semiparametric Mixed-Effects Model</h3>
+                <p class="tags">Expectation–Maximization, mixed-effects models, clustering</p>
+                <p>
+                    A trivariate, data-driven model of how classroom environments affect student
+                    performance. Each class is assigned to a cluster with a positive or negative effect on
+                    scores, estimated with an Expectation–Maximization algorithm. The methodology builds on
+                    research from Politecnico di Milano and was applied to Luxembourgish educational data
+                    at SCRIPT.
+                </p>
+            </article>
+
+            <article class="entry">
+                <h3>Deep Learning for Blood Cell Image Classification</h3>
+                <p class="tags">TensorFlow, CNN, transfer learning</p>
+                <p>
+                    Team project to classify 8 types of blood cells from 96×96 RGB images. We started from a
+                    CNN built from scratch and moved to transfer learning (ConvNeXtSmall, ResNet50V2,
+                    EfficientNetB3, InceptionV3) with fine-tuning, custom augmentation and mixed precision
+                    training. The final ConvNeXtSmall model reached 97.66% test accuracy.
+                </p>
+                <p>
+                    <strong>My contribution:</strong> selecting layers to fine-tune, refining augmentation
+                    strategies and optimizing the training pipeline.
+                </p>
+                <p class="links">
+                    <a href="https://github.com/Zenopera/BloodCellsClassification" target="_blank" rel="noopener">Repository</a>
+                    <a href="assets/pdfs/Report_LOS_PINGUINOS.pdf" target="_blank" rel="noopener">Full report (PDF)</a>
+                </p>
+            </article>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <dl class="skills">
+                <dt>Programming and data</dt>
+                <dd>Python (Pandas, NumPy, SciPy, Scikit-learn), R, SQL</dd>
+
+                <dt>Statistics and machine learning</dt>
+                <dd>Statistical inference, regression, classification, clustering, Bayesian models, A/B testing, end-to-end applied machine learning (preprocessing, feature engineering, model selection, evaluation)</dd>
+
+                <dt>Deep learning</dt>
+                <dd>TensorFlow, PyTorch; CNNs, RNNs/LSTMs, Transformers, Physics-Informed Neural Networks</dd>
+
+                <dt>Tools</dt>
+                <dd>Git and GitHub, data pipelines and DAGs</dd>
+
+                <dt>Languages</dt>
+                <dd>Italian (native), English (fluent), Spanish (intermediate)</dd>
+            </dl>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <div>
+                        <h3>MSc in Mathematical Engineering, Statistical Learning</h3>
+                        <p class="org">Politecnico di Milano</p>
+                    </div>
+                    <p class="when">Sep 2023 – Mar 2026</p>
+                </div>
+                <p>
+                    Characterizing courses: Machine Learning, Artificial Neural Networks and Deep Learning,
+                    Applied Statistics, Bayesian Statistics, Real and Functional Analysis.
+                    Focus on designing, implementing and analyzing machine learning models and on rigorous
+                    statistical approaches to complex datasets.
+                </p>
+            </article>
+
+            <article class="entry">
+                <div class="entry-head">
+                    <div>
+                        <h3>BSc in Mathematical Engineering</h3>
+                        <p class="org">Politecnico di Milano</p>
+                    </div>
+                    <p class="when">Sep 2020 – Sep 2023</p>
+                </div>
+                <p>
+                    Strong mathematical foundation with a focus on numerical methods, optimization,
+                    data analysis and statistical modeling.
+                </p>
+            </article>
+
+            <h3 class="subhead">Online courses</h3>
+            <ul class="plain">
+                <li><strong>Speak Like a Pro: Public Speaking for Professionals</strong> (Udemy, Jennifer Hennings). Completed.</li>
+                <li><strong>The AI Engineer Course 2026: Complete AI Engineer Bootcamp</strong> (Udemy, 365 Careers). Completed. Covers Python, NLP, Transformers, LLMs, LangChain, Hugging Face and API integration.</li>
+            </ul>
+        </section>
+
+        <!-- Passions -->
+        <section id="passions">
+            <h2>Outside of work</h2>
+            <p>
+                I like staying active in nature: basketball, hiking, skiing and, lately, bouldering.
+                I also play guitar and sing, and I've started a music project with a friend that is
+                still in its early, unpublished stage.
+            </p>
+            <div class="media">
+                <video controls preload="none" playsinline aria-label="Music clip">
+                    <source src="assets/videos/musicc.mp4" type="video/mp4">
+                </video>
+                <video controls preload="none" playsinline aria-label="Basketball clip">
                     <source src="assets/videos/basket.mp4" type="video/mp4">
                 </video>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>If you want to get in touch, feel free to reach out via LinkedIn or email:</p>
-        <ul>
-            <li>
-                LinkedIn: 
-                <a href="https://www.linkedin.com/in/zeno-peracchione-a916941b8" target="_blank">
-                    Zeno Peracchione
-                </a>
-            </li>
-            <li>
-                Email: 
-                <a href="mailto:peracchionezeno@gmail.com">peracchionezeno@gmail.com</a>
-            </li>
-        </ul>
-    </section>
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>The quickest way to reach me is by email or LinkedIn.</p>
+            <ul class="plain">
+                <li>Email: <a href="mailto:peracchionezeno@gmail.com">peracchionezeno@gmail.com</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/zeno-peracchione-a916941b8" target="_blank" rel="noopener">Zeno Peracchione</a></li>
+                <li>GitHub: <a href="https://github.com/Zenopera" target="_blank" rel="noopener">github.com/Zenopera</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Zeno Peracchione</p>
+    </footer>
 
 </body>
 </html>
